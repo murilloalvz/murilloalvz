@@ -9,6 +9,7 @@ Meu objetivo é transformar estudo em software demonstrável: aplicações que c
 ## O que estou fazendo agora
 
 - Desenvolvendo o **LeadForge AI**, um copiloto comercial para freelancers com FastAPI, SQLAlchemy, discovery de empresas, análise de sites, testes e CI
+- Desenvolvendo o **Crypto Copy Trader**, laboratório read-only de análise on-chain na Solana com discovery de wallets, Token Risk, paper trading e inteligência social orientada por dados
 - Evoluindo uma aplicação de **análise do mercado financeiro** com Python, Pandas, yfinance, indicadores e Streamlit
 - Estudando **Python Essentials 2**, após concluir o **Python Essentials 1 — Cisco Networking Academy**
 - Aprofundando conhecimentos em **SQL, APIs, automação/RPA e fundamentos de IA/ML**
@@ -50,6 +51,15 @@ Aplicação web para análise de receitas e despesas a partir de arquivos CSV, c
 Projeto em evolução para coleta e análise de dados reais do mercado financeiro. Trabalha com séries históricas, retorno do período, retorno diário, volatilidade, médias móveis e visualizações.
 
 **Python • Pandas • yfinance • Matplotlib • Streamlit**
+
+---
+
+### [Crypto Copy Trader](https://github.com/murilloalvz/crypto-copy-trader)
+Laboratório **read-only/paper** para investigar estratégias on-chain na Solana sem executar ordens reais. O projeto combina discovery e avaliação de wallets, Copyability Score, monitoramento de tokens, Token Risk, checkpoints de preço e avaliação estatística com controle de slippage, exposição e amostra pequena.
+
+A camada mais recente inicia a coleta de eventos sociais por contas configuráveis, registrando timestamps e latência para estudar — sem assumir — se determinados eventos antecedem movimentos de mercado.
+
+**Python • SQLite • Solana • APIs • Análise de Dados • Testes Automatizados**
 
 ## Experiência
 
