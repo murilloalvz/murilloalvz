@@ -1,64 +1,43 @@
 # Murillo Lourenço
 
-**Data & AI | Python • SQL • Automation • APIs**
+Python back-end developer building applied AI systems that can be tested, measured and run — not just demoed.
 
-Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Sorocaba**, construindo projetos de ponta a ponta em **dados, automação e software com IA** — da coleta e tratamento de dados até APIs, persistência, análise, testes e interfaces.
+Systems Analysis and Development student at FATEC Sorocaba (4th semester), targeting intern / junior roles in Applied AI Engineering, Python Back-end and Forward Deployed AI Engineering by February 2027. Technical English — TOEIC 720.
 
-Atualmente busco evoluir para oportunidades em **Dados, IA e Automação**, combinando base analítica com desenvolvimento Python e engenharia de software.
+## What I build
 
-## Competências
+- **Document AI systems** — ingestion, hybrid search and structured extraction from PDFs, with guardrails against hallucination.
+- **AI back-ends** — async FastAPI services with strict Pydantic v2 contracts, structured outputs and tool use / MCP agents.
+- **Evaluation first** — automated eval suites (Pytest, LLM-as-a-Judge) that measure accuracy, safe refusal, latency and cost before a feature is called done.
 
-**Dados:** Python, Pandas, NumPy, SQL, análise exploratória, transformação de dados, visualização e dashboards  
-**Backend & automação:** FastAPI, APIs REST, SQLAlchemy, SQLite, Alembic, automação de processos e integrações  
-**Engenharia:** Git/GitHub, testes automatizados, CI, modularização e documentação técnica  
-**Em evolução:** ETL/ELT, Machine Learning, RPA e pipelines de dados
+## Stack
 
-Também trabalho academicamente com **Java, C#, Programação Orientada a Objetos, HTML/CSS e bancos de dados**.
+- **Back-end:** Python (async), FastAPI, Pydantic v2, REST, SSE
+- **Data & AI:** PostgreSQL, pgvector, hybrid search (vector + FTS), RAG, agents / tool use / MCP, structured outputs, guardrails
+- **Quality & infra:** Docker, Docker Compose, Pytest, evals, GitHub Actions, Ruff
 
-## Projetos em destaque
+## Featured projects
 
-### [LeadForge AI](https://github.com/murilloalvz/leadforge-ai)
-**Copiloto comercial para freelancers**, construído como produto e não apenas como protótipo de estudo. O backend já integra discovery de empresas, análise de sites e evidências, persistência e avaliação de oportunidades.
+- **DocOps AI Agent** — solo project, in active development. Hybrid RAG over PDFs (PostgreSQL + pgvector), strict Pydantic extraction contracts and an eval suite for accuracy, safe refusal, latency and cost.
+- **LeadForge AI** — team graduation project (TG), FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). My scope: AI Engine & Back-end — lead enrichment and qualification flow, agents, Pydantic data contracts and eval suite.
+- **crypto-copy-trader** — Solana wallet research and paper-trading lab. Honest evaluation under slippage stress; no live orders, no real money.
 
-`Python` `FastAPI` `SQLAlchemy` `Alembic` `SQLite` `APIs` `Pytest` `CI`
+## How I work
 
-**O que demonstra:** arquitetura backend, integração com dados externos, modelagem/persistência, validação, testes e evolução incremental de produto.
+Small, typed, tested services. Every AI feature ships with the eval that would catch it getting worse. Limitations are documented in the README, not hidden.
 
-### [Crypto Copy Trader](https://github.com/murilloalvz/crypto-copy-trader)
-Laboratório de **análise on-chain e paper trading na Solana**, sem execução de ordens reais. Combina discovery e avaliação de wallets, análise de risco/liquidez, monitoramento de tokens, checkpoints de preço e experimentação orientada por dados.
+## Experience
 
-`Python` `SQLite` `Solana` `APIs` `Data Analysis` `Automated Tests`
+**PROATI / SEDUC-SP — Technology Support.** Hands-on IT support: user support, equipment setup, troubleshooting and infrastructure support in a school environment.
 
-**O que demonstra:** ingestão e persistência de dados, scoring, regras de risco, monitoramento, avaliação estatística e integração com múltiplas fontes públicas.
+## Education & certifications
 
-### [Dashboard Financeiro](https://github.com/murilloalvz/dashboard-financeiro)
-Aplicação web para transformar movimentações em CSV em uma análise financeira interativa, com validação, filtros, indicadores, gráficos e exportação.
+- Technology in Systems Analysis and Development — FATEC Sorocaba, 4th semester
+- Python Essentials 1 — Cisco Networking Academy, completed
+- Python Essentials 2 — Cisco Networking Academy, in progress
 
-`Python` `Pandas` `Streamlit` `Matplotlib`
+## Contact
 
-**[Aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)**
-
-**O que demonstra:** tratamento e visualização de dados, construção de dashboard e entrega de uma aplicação utilizável.
-
-### [Análise do Mercado Financeiro](https://github.com/murilloalvz/analise-mercado-financeiro)
-Projeto de análise de séries históricas do mercado financeiro com coleta de dados reais, retornos, volatilidade, médias móveis e comparação de ativos.
-
-`Python` `Pandas` `NumPy` `yfinance` `Matplotlib` `Streamlit`
-
-**O que demonstra:** análise de séries temporais, indicadores, consumo de dados externos e organização modular de código.
-
-## Experiência
-
-**PROATI / SEDUC-SP — Suporte de Tecnologia**  
-Experiência prática em TI com suporte a usuários, configuração e preparação de equipamentos, diagnóstico de problemas e apoio à infraestrutura tecnológica em ambiente escolar.
-
-## Formação & certificações
-
-- **Tecnologia em Análise e Desenvolvimento de Sistemas — FATEC Sorocaba** — 4º semestre
-- **Python Essentials 1 — Cisco Networking Academy** — concluído
-- **Python Essentials 2 — Cisco Networking Academy** — em andamento
-
-## Contato
-
-**Sorocaba, SP — Brasil**  
-**E-mail:** [murilloalveslou@outlook.com](mailto:murilloalveslou@outlook.com)
+Sorocaba, SP — Brazil
+Email: murilloalveslou@outlook.com
+LinkedIn: link in the profile sidebar.
