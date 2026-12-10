@@ -18,8 +18,8 @@ Python (assíncrono), FastAPI, Pydantic v2, REST, SSE. PostgreSQL, pgvector, bus
 
 ## Outros projetos
 
-- **[Dashboard Financeiro](https://github.com/murilloalvz/dashboard-financeiro)** — aplicação web que transforma movimentações em CSV em análise financeira interativa, com validação, filtros, indicadores, gráficos e exportação. [Aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)
-- **[Análise do Mercado Financeiro](https://github.com/murilloalvz/analise-mercado-financeiro)** — análise de séries históricas com dados reais do mercado financeiro: retornos, volatilidade, médias móveis e comparação de ativos.
+- **[Dashboard Financeiro](https://github.com/murilloalvz/dashboard-financeiro)** — aplicação web que transforma movimentações em CSV em análise financeira interativa, com validação, filtros, indicadores, gráficos e exportação. Python, Pandas, Matplotlib, Streamlit. [Aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)
+- **[Análise do Mercado Financeiro](https://github.com/murilloalvz/analise-mercado-financeiro)** — análise de séries históricas com dados reais do mercado financeiro: retornos, volatilidade, médias móveis e comparação de ativos. Python, Pandas, yfinance, Matplotlib, Streamlit. [Aplicação online](https://market-analysis-dashboard.streamlit.app/)
 
 ## Como eu trabalho
 
