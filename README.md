@@ -22,6 +22,11 @@ Estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semes
 - **LeadForge AI** — projeto de Trabalho de Graduação (TG) em equipe, FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). Minha atuação: Engine de IA & Back-end — fluxo de enriquecimento e qualificação de leads, agentes, contratos de dados em Pydantic e suíte de evals.
 - **crypto-copy-trader** — laboratório de pesquisa de wallets na Solana e paper trading. Avaliação honesta sob estresse de slippage; sem ordens reais, sem dinheiro real.
 
+## Projetos de base
+
+- **[Dashboard Financeiro](https://github.com/murilloalvz/dashboard-financeiro)** — aplicação web que transforma movimentações em CSV em análise financeira interativa, com validação, filtros, indicadores, gráficos e exportação. [Aplicação online](https://dashboard-financeiro-murilloalvz.streamlit.app/)
+- **[Análise do Mercado Financeiro](https://github.com/murilloalvz/analise-mercado-financeiro)** — análise de séries históricas com dados reais do mercado financeiro: retornos, volatilidade, médias móveis e comparação de ativos.
+
 ## Como eu trabalho
 
 Serviços pequenos, tipados e testados. Toda funcionalidade de IA sai com o eval que detectaria uma piora. Limitações são documentadas no README, não escondidas.
