@@ -34,6 +34,7 @@ Gosto de escrever código pequeno e testado, e de documentar o que ainda não fu
 
 - Análise e Desenvolvimento de Sistemas — FATEC Sorocaba, 4º semestre (formatura prevista dez/2027)
 - Python Essentials 1 e 2 — Cisco Networking Academy, concluídos (2026)
+- Cybersecurity Fundamentals — IBM SkillsBuild (nov/2026)
 - Inglês intermediário — TOEIC 720
 
 ## Contato
