@@ -6,7 +6,8 @@ Estou estudando e construindo sistemas de IA que dá pra testar e medir: APIs em
 
 ## Stack
 
-Python (assíncrono), FastAPI, Pydantic v2, REST, SSE. PostgreSQL, pgvector, busca híbrida (vetorial + texto), RAG, agentes e tool use / MCP, saídas estruturadas, guardrails. Docker, Docker Compose, Pytest, evals, GitHub Actions, Ruff.
+**Usando:** Python (assíncrono), FastAPI, Pydantic v2, REST.
+**Estudando:** PostgreSQL, pgvector, busca híbrida (vetorial + texto), RAG, agentes e tool use / MCP, saídas estruturadas, guardrails, SSE, Docker, Docker Compose, Pytest, evals, GitHub Actions, Ruff.
 
 ## Projetos
 
