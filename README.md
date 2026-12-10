@@ -40,6 +40,7 @@ Serviços pequenos, tipados e testados. Toda funcionalidade de IA sai com o eval
 - Tecnologia em Análise e Desenvolvimento de Sistemas — FATEC Sorocaba, 4º semestre
 - Python Essentials 1 — Cisco Networking Academy, concluído
 - Python Essentials 2 — Cisco Networking Academy, concluído
+- Inglês intermediário — TOEIC 720
 
 ## Contato
 
