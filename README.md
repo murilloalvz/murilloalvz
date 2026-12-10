@@ -34,7 +34,7 @@ Small, typed, tested services. Every AI feature ships with the eval that would c
 
 - Technology in Systems Analysis and Development — FATEC Sorocaba, 4th semester
 - Python Essentials 1 — Cisco Networking Academy, completed
-- Python Essentials 2 — Cisco Networking Academy, in progress
+- Python Essentials 2 — Cisco Networking Academy, completed
 
 ## Contact
 
