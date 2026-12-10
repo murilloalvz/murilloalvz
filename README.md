@@ -1,8 +1,8 @@
 # Murillo Lourenço
 
-Desenvolvedor back-end Python construindo sistemas de IA aplicada que podem ser testados, medidos e colocados para rodar — não apenas demonstrados.
+Desenvolvedor back-end Python construindo sistemas de IA aplicada que podem ser testados, medidos e colocados para rodar, não apenas demonstrados.
 
-Estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semestre), buscando vagas de estágio / júnior em Engenharia de IA Aplicada, Back-end Python e Forward Deployed AI Engineering até fevereiro de 2027. Inglês técnico — TOEIC 720.
+Estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semestre), buscando vagas de estágio / júnior em Engenharia de IA Aplicada, Back-end Python e Forward Deployed AI Engineering. Inglês técnico - TOEIC 720.
 
 ## O que eu construo
 
