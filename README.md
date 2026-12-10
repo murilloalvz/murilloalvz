@@ -19,7 +19,7 @@ Estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semes
 ## Projetos em destaque
 
 - **DocOps AI Agent** — projeto solo, em desenvolvimento ativo. RAG híbrido sobre PDFs (PostgreSQL + pgvector), contratos rígidos de extração em Pydantic e suíte de evals para precisão, recusa segura, latência e custo.
-- **LeadForge AI** — projeto de Trabalho de Graduação (TG) em equipe, FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). Minha atuação: Engine de IA & Back-end — fluxo de enriquecimento e qualificação de leads, agentes, contratos de dados em Pydantic e suíte de evals.
+- **LeadForge AI** — projeto de Trabalho de Graduação (TG) em equipe, FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). Minha atuação: Back-end — API de autenticação, perfil, busca e ranking de oportunidades. Engine de IA (enriquecimento e qualificação por agentes, contratos em Pydantic e evals) em desenvolvimento; a IA ainda não está aplicada no projeto.
 - **crypto-copy-trader** — laboratório de pesquisa de wallets na Solana e paper trading. Avaliação honesta sob estresse de slippage; sem ordens reais, sem dinheiro real.
 
 ## Projetos de base
