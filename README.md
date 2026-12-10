@@ -14,7 +14,7 @@ Python (assíncrono), FastAPI, Pydantic v2, REST, SSE. PostgreSQL, pgvector, bus
 
 **LeadForge AI** — Trabalho de Graduação em equipe, FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). Eu cuido do back-end (autenticação, perfil, busca e ranking de oportunidades) e desenho a Engine de IA. A IA ainda não está aplicada no projeto.
 
-**crypto-copy-trader** — laboratório de pesquisa de carteiras na Solana, só paper trading. Detector em 3 versões congeladas por hash, plano de análise pré-registrado (H1–H14) e 440+ testes automatizados; validação em coleta, sem vantagem comprovada até aqui. Sem ordens reais e sem dinheiro real.
+**crypto-copy-trader** — laboratório de pesquisa de carteiras na Solana, só paper trading. Detector em 3 versões congeladas por hash, plano de análise pré-registrado (H1–H14) e 1.440 testes automatizados; validação em coleta, sem vantagem comprovada até aqui. Sem ordens reais e sem dinheiro real.
 
 ## Outros projetos
 
