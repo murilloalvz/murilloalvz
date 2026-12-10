@@ -1,43 +1,43 @@
 # Murillo Lourenço
 
-Python back-end developer building applied AI systems that can be tested, measured and run — not just demoed.
+Desenvolvedor back-end Python construindo sistemas de IA aplicada que podem ser testados, medidos e colocados para rodar — não apenas demonstrados.
 
-Systems Analysis and Development student at FATEC Sorocaba (4th semester), targeting intern / junior roles in Applied AI Engineering, Python Back-end and Forward Deployed AI Engineering by February 2027. Technical English — TOEIC 720.
+Estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semestre), buscando vagas de estágio / júnior em Engenharia de IA Aplicada, Back-end Python e Forward Deployed AI Engineering até fevereiro de 2027. Inglês técnico — TOEIC 720.
 
-## What I build
+## O que eu construo
 
-- **Document AI systems** — ingestion, hybrid search and structured extraction from PDFs, with guardrails against hallucination.
-- **AI back-ends** — async FastAPI services with strict Pydantic v2 contracts, structured outputs and tool use / MCP agents.
-- **Evaluation first** — automated eval suites (Pytest, LLM-as-a-Judge) that measure accuracy, safe refusal, latency and cost before a feature is called done.
+- **Sistemas de IA para documentos** — ingestão, busca híbrida e extração estruturada de PDFs, com guardrails contra alucinação.
+- **Back-ends de IA** — serviços FastAPI assíncronos com contratos rígidos em Pydantic v2, saídas estruturadas e agentes com tool use / MCP.
+- **Avaliação em primeiro lugar** — suítes automatizadas de evals (Pytest, LLM-as-a-Judge) que medem precisão, recusa segura, latência e custo antes de uma funcionalidade ser considerada pronta.
 
 ## Stack
 
-- **Back-end:** Python (async), FastAPI, Pydantic v2, REST, SSE
-- **Data & AI:** PostgreSQL, pgvector, hybrid search (vector + FTS), RAG, agents / tool use / MCP, structured outputs, guardrails
-- **Quality & infra:** Docker, Docker Compose, Pytest, evals, GitHub Actions, Ruff
+- **Back-end:** Python (assíncrono), FastAPI, Pydantic v2, REST, SSE
+- **Dados & IA:** PostgreSQL, pgvector, busca híbrida (vetorial + FTS), RAG, agentes / tool use / MCP, saídas estruturadas, guardrails
+- **Qualidade & infra:** Docker, Docker Compose, Pytest, evals, GitHub Actions, Ruff
 
-## Featured projects
+## Projetos em destaque
 
-- **DocOps AI Agent** — solo project, in active development. Hybrid RAG over PDFs (PostgreSQL + pgvector), strict Pydantic extraction contracts and an eval suite for accuracy, safe refusal, latency and cost.
-- **LeadForge AI** — team graduation project (TG), FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). My scope: AI Engine & Back-end — lead enrichment and qualification flow, agents, Pydantic data contracts and eval suite.
-- **crypto-copy-trader** — Solana wallet research and paper-trading lab. Honest evaluation under slippage stress; no live orders, no real money.
+- **DocOps AI Agent** — projeto solo, em desenvolvimento ativo. RAG híbrido sobre PDFs (PostgreSQL + pgvector), contratos rígidos de extração em Pydantic e suíte de evals para precisão, recusa segura, latência e custo.
+- **LeadForge AI** — projeto de Trabalho de Graduação (TG) em equipe, FATEC Sorocaba. [Skullo093/prjLeadForge](https://github.com/Skullo093/prjLeadForge). Minha atuação: Engine de IA & Back-end — fluxo de enriquecimento e qualificação de leads, agentes, contratos de dados em Pydantic e suíte de evals.
+- **crypto-copy-trader** — laboratório de pesquisa de wallets na Solana e paper trading. Avaliação honesta sob estresse de slippage; sem ordens reais, sem dinheiro real.
 
-## How I work
+## Como eu trabalho
 
-Small, typed, tested services. Every AI feature ships with the eval that would catch it getting worse. Limitations are documented in the README, not hidden.
+Serviços pequenos, tipados e testados. Toda funcionalidade de IA sai com o eval que detectaria uma piora. Limitações são documentadas no README, não escondidas.
 
-## Experience
+## Experiência
 
-**PROATI / SEDUC-SP — Technology Support.** Hands-on IT support: user support, equipment setup, troubleshooting and infrastructure support in a school environment.
+**PROATI / SEDUC-SP — Suporte de Tecnologia.** Suporte prático de TI: atendimento a usuários, configuração de equipamentos, diagnóstico de problemas e apoio à infraestrutura em ambiente escolar.
 
-## Education & certifications
+## Formação & certificações
 
-- Technology in Systems Analysis and Development — FATEC Sorocaba, 4th semester
-- Python Essentials 1 — Cisco Networking Academy, completed
-- Python Essentials 2 — Cisco Networking Academy, completed
+- Tecnologia em Análise e Desenvolvimento de Sistemas — FATEC Sorocaba, 4º semestre
+- Python Essentials 1 — Cisco Networking Academy, concluído
+- Python Essentials 2 — Cisco Networking Academy, concluído
 
-## Contact
+## Contato
 
-Sorocaba, SP — Brazil
-Email: murilloalveslou@outlook.com
-LinkedIn: link in the profile sidebar.
+Sorocaba, SP — Brasil
+E-mail: murilloalveslou@outlook.com
+LinkedIn: link na barra lateral do perfil.
