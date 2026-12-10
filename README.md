@@ -1,6 +1,6 @@
 # Murillo Lourenço
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semestre) e estou buscando estágio ou uma vaga júnior em IA aplicada, back-end Python ou FDE até fevereiro de 2027. Inglês técnico, TOEIC 720.
+Sou estudante de Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (4º semestre) e estou buscando estágio ou uma vaga júnior em IA aplicada, back-end Python ou FDE. Inglês técnico, TOEIC 720.
 
 Estou estudando e construindo sistemas de IA que dá pra testar e medir: APIs em Python, RAG e agentes, com contratos claros de dados e testes antes de qualquer coisa ir pra frente. No momento estou estudando APIs de LLM e RAG na prática, e machine learning com scikit-learn.
 
