@@ -3,8 +3,8 @@
 Sorocaba, SP, Brasil • Estudante de ADS na FATEC Sorocaba. Foco em **engenharia back-end com Python** e transição para **Applied AI** a partir dos fundamentos de software.
 
 ### Stack
-- **Em projetos atuais:** Python, SQL, Pandas, Matplotlib, Streamlit, Git
-- **Estudando e construindo:** HTTP/APIs (`httpx`, `async/await`), FastAPI, Pydantic, PostgreSQL (`pgvector`), RAG, Evals (`pytest`), Docker
+- **Uso hoje:** Python, SQL (SQLite), FastAPI, Pydantic, APIs REST, Pandas, NumPy, Matplotlib, Streamlit, HTML/CSS/JavaScript, Git e GitHub
+- **Em desenvolvimento:** PostgreSQL (`pgvector`), Docker, testes e evals com `pytest`, RAG e busca híbrida, agentes de IA e MCP, engenharia de prompt, `httpx` e `async/await`
 
 ### Projetos
 - **[radar-preco-passagens](https://github.com/murilloalvz/radar-preco-passagens)** — Ferramenta de análise de preços de passagens em Python e SQL com interface simples para classificar tarifas boas ou caras.
